@@ -1,0 +1,304 @@
+{
+ "catalogo": {
+  "estudio": "Fabiana Silva",
+  "profissionais": [
+   {
+    "id": "p1",
+    "nome": "Fabiana Silva",
+    "area": "Maquiagem"
+   }
+  ],
+  "servicos": [
+   {
+    "id": "s0",
+    "nome": "Maquiagem social",
+    "preco": 150,
+    "duracao": 90,
+    "profId": "p1",
+    "profs": [
+     "p1"
+    ],
+    "combo": false
+   },
+   {
+    "id": "s1",
+    "nome": "Maquiagem e penteado",
+    "preco": 250,
+    "duracao": 150,
+    "profId": "p1",
+    "profs": [
+     "p1"
+    ],
+    "combo": false
+   },
+   {
+    "id": "s2",
+    "nome": "Maquiagem de formanda",
+    "preco": 200,
+    "duracao": 100,
+    "profId": "p1",
+    "profs": [
+     "p1"
+    ],
+    "combo": false
+   },
+   {
+    "id": "s3",
+    "nome": "Penteado",
+    "preco": 120,
+    "duracao": 60,
+    "profId": "p1",
+    "profs": [
+     "p1"
+    ],
+    "combo": false
+   },
+   {
+    "id": "s4",
+    "nome": "Teste de noiva",
+    "preco": 180,
+    "duracao": 120,
+    "profId": "p1",
+    "profs": [
+     "p1"
+    ],
+    "combo": false
+   }
+  ],
+  "expediente": {
+   "passo": 30,
+   "janelas": {
+    "1": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "2": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "3": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "4": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "5": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "6": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ]
+   },
+   "acrescimo": {
+    "valor": 0,
+    "domingo": false,
+    "feriado": false
+   },
+   "feriados": [
+    "2026-12-25",
+    "2027-01-01",
+    "2027-03-26",
+    "2027-04-21",
+    "2027-05-01",
+    "2027-09-07",
+    "2027-10-12",
+    "2027-11-02",
+    "2027-11-15",
+    "2027-11-20",
+    "2027-12-25"
+   ],
+   "dias": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "ini": "08:00",
+   "fim": "20:00"
+  },
+  "atualizadoEm": "2026-11-24T16:31:54.724Z"
+ },
+ "geral": {
+  "estudio": "Fabiana Silva",
+  "profissionais": [
+   {
+    "id": "p1",
+    "nome": "Fabiana Silva",
+    "area": "Maquiagem",
+    "cor": "#A4566B"
+   }
+  ],
+  "servicos": [
+   {
+    "id": "s0",
+    "nome": "Maquiagem social",
+    "preco": 150,
+    "duracao": 90,
+    "profId": "p1",
+    "profs": [
+     "p1"
+    ],
+    "combo": false,
+    "retornos": [],
+    "cuidados": "",
+    "retornoDias": null,
+    "divisao": []
+   },
+   {
+    "id": "s1",
+    "nome": "Maquiagem e penteado",
+    "preco": 250,
+    "duracao": 150,
+    "profId": "p1",
+    "profs": [
+     "p1"
+    ],
+    "combo": false,
+    "retornos": [],
+    "cuidados": "",
+    "retornoDias": null,
+    "divisao": []
+   },
+   {
+    "id": "s2",
+    "nome": "Maquiagem de formanda",
+    "preco": 200,
+    "duracao": 100,
+    "profId": "p1",
+    "profs": [
+     "p1"
+    ],
+    "combo": false,
+    "retornos": [],
+    "cuidados": "",
+    "retornoDias": null,
+    "divisao": []
+   },
+   {
+    "id": "s3",
+    "nome": "Penteado",
+    "preco": 120,
+    "duracao": 60,
+    "profId": "p1",
+    "profs": [
+     "p1"
+    ],
+    "combo": false,
+    "retornos": [],
+    "cuidados": "",
+    "retornoDias": null,
+    "divisao": []
+   },
+   {
+    "id": "s4",
+    "nome": "Teste de noiva",
+    "preco": 180,
+    "duracao": 120,
+    "profId": "p1",
+    "profs": [
+     "p1"
+    ],
+    "combo": false,
+    "retornos": [],
+    "cuidados": "",
+    "retornoDias": null,
+    "divisao": []
+   }
+  ],
+  "msgs": {
+   "confirmacao": "Oii {nome}, posso confirmar seu horário para {servico} {quando} às {hora}? 💗",
+   "lembrete": "Oi, {nome}! Passando pra lembrar do seu horário amanhã, {data}, às {hora}, para {servico}. Te espero no {estudio}, no nosso estúdio.",
+   "cuidados": "Oi, {nome}! Obrigada pela visita. Seguem os cuidados com seu {servico}:\n{cuidados}\nQualquer dúvida, é só me chamar.",
+   "retorno": "Oi, {nome}! Já está chegando a hora da manutenção do seu {servico}.\n{precos}\nQuer que eu reserve um horário pra você?",
+   "proxima": "Oi, {nome}! Amei cuidar de você hoje 💛\nPra manter seu {servico} sempre lindo, {janela}\n{precos}\nQual dia e horário ficam melhor pra você? Já deixo reservado!",
+   "proxima2": "Oi, {nome}! Passando pra ver se já dá pra reservar seu próximo horário de {servico}.\n{Janela}\n{precos}\nQual dia e horário ficam bons pra você?"
+  },
+  "semProxima": "maquiagem|penteado|babyliss",
+  "msgsManuais": false,
+  "catEntrada": [
+   "Atendimento",
+   "Venda de produto",
+   "Outro"
+  ],
+  "formas": [
+   "Pix",
+   "Dinheiro",
+   "Cartão de débito",
+   "Cartão de crédito",
+   "Link de pagamento (crédito)"
+  ],
+  "proxAte": 30,
+  "catSaida": [
+   "Material",
+   "Aluguel",
+   "Contas",
+   "Marketing",
+   "Outro"
+  ],
+  "taxas": {
+   "Cartão de crédito": {
+    "pct": 3.15,
+    "proxDiaUtil": true
+   },
+   "Dinheiro": {
+    "proxDiaUtil": false,
+    "pct": 0
+   },
+   "Link de pagamento (crédito)": {
+    "pct": 4.2,
+    "proxDiaUtil": true
+   },
+   "Cartão de débito": {
+    "proxDiaUtil": true,
+    "pct": 1.37
+   }
+  },
+  "taxaDomicilio": 30,
+  "domicilioServicos": "maquiagem|penteado|babyliss",
+  "proxDe": 20,
+  "reservaHora": "22:00",
+  "reservaPct": 10,
+  "reservaAtiva": false,
+  "diasSumida": 45,
+  "reservaInicio": "2026-10-10",
+  "domicilioAtivo": false,
+  "anamneseAtiva": true
+ },
+ "secretaria": {
+  "ativo": true,
+  "tipos": {
+   "confirmacao": true,
+   "lembrete": true,
+   "retorno": true,
+   "conflito": false,
+   "cuidados": true
+  },
+  "textos": {
+   "cuidados": "Oi, {nome}! Seguem os cuidados com seu {servico}:\n{cuidados}\n\nObrigada pela confiança, foi um prazer te atender! 💗 Qualquer dúvida, estou à disposição.",
+   "conflito": "Oii {nome}, que pena! O horário de {hora} do {quando} acabou de ser reservado por outra cliente. 😕 Mas você pode agendar um outro horário pelo link: {link} 💗"
+  },
+  "janela": [
+   "07:00",
+   "23:00"
+  ],
+  "cuidadosDe": "00:00"
+ }
+}
