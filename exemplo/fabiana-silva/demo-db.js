@@ -8,7 +8,7 @@
 
   function dadosReais(){
     const x = new XMLHttpRequest();
-    x.open("GET", (document.currentScript && document.currentScript.dataset.dados) || "dados.json", false);
+    x.open("GET", (document.currentScript && document.currentScript.dataset.dados) || "../dados-lyslie.json", false);
     x.send(null);
     return JSON.parse(x.responseText);
   }
@@ -40,7 +40,7 @@
       a14: ag("c6", S(0), dia(-12), "19:00", "concluido"),
       a15: ag("c10", S(1), dia(-2), "09:30", "concluido")
     };
-    const anam = { nascimento: "1995-04-12", alergias: "Não", gestante: "Não", medicamentos: "Não", acidos: "Não", pele: "Não", sensivel: "Sim", micro: "Não", antes: "Não", reacao: "Não", depilacao: "Não", sol: "Não", obs: "", preenchidaEm: agoraISO() };
+    const anam = { nascimento: "1995-04-12", alergias: "Não", gestante: "Não", medicamentos: "Não", acidos: "Não", pele: "Não", sensivel: "Sim", micro: "Não", antes: "Não", reacao: "Não", depilacao: "Não", sol: "Não", obs: "", preenchidaEm: dia(-47) };
     clientes.c2.anamnese = anam;
     const caixa = {}; let n = 0;
     [[0,"Ana Luiza Rocha",S(2).preco,"Pix"],[-1,"Lívia Martins",S(1).preco,"Pix"],[-2,"Marina Teles",S(1).preco,"Cartão de débito"],[-3,"Renata Alves",S(1).preco,"Cartão de crédito"],[-5,"Camila Prado",S(2).preco,"Pix"],[-9,"Paula Ramos",S(2).preco,"Cartão de crédito"],[-12,"Fernanda Lopes",S(0).preco,"Pix"],[-16,"Bruna Costa",S(2).preco,"Pix"],[-18,"Júlia Neves",S(4).preco,"Dinheiro"],[-21,"Ana Luiza Rocha",S(1).preco,"Pix"],[-23,"Carla Dias",S(3).preco,"Pix"]]
