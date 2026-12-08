@@ -1,0 +1,1 @@
+window.CLIENTE = {"nome": "Duda Neves", "sigla": "DN", "cidade": "", "titulo": "Duda Neves · Agenda", "site": "", "firebase": {}, "anamnese": "cilios", "tema": {"accent": "#A4566B", "accentSoft": "#F8E8EB", "gold": "linear-gradient(135deg,#E3B3BE 0%,#C27F90 50%,#A4566B 100%)", "goldText": "linear-gradient(180deg,#D59AA8 0%,#B96F82 55%,#954A5E 100%)"}};
