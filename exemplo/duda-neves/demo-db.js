@@ -8,7 +8,7 @@
 
   function dadosReais(){
     const x = new XMLHttpRequest();
-    x.open("GET", (document.currentScript && document.currentScript.dataset.dados) || "../dados-lyslie.json", false);
+    x.open("GET", (document.currentScript && document.currentScript.dataset.dados) || "dados.json", false);
     x.send(null);
     return JSON.parse(x.responseText);
   }
@@ -25,7 +25,7 @@
     const ag = (cid, s, data, hora, status) => ({ clienteId: cid, profId: s.profId || prof, divisao: [], servicos: [{ id: s.id, nome: s.nome, preco: s.preco, duracao: s.duracao }], servicoId: s.id, servicoNome: s.nome, domicilio: null, data, hora, valor: s.preco, duracao: s.duracao, obs: "", status, ...(status === "concluido" ? { pago: { valor: s.preco, forma: "Pix" } } : {}), criadoEm: agoraISO() });
     const agendamentos = {
       a1: ag("c1", S(2), dia(0), "08:00", "concluido"),
-      a2: ag("c2", S(0), dia(0), "14:00", "confirmado"),
+      a2: ag("c2", S(0), dia(0), "10:00", "confirmado"),
       a3: ag("c3", S(1), dia(0), "14:00", "confirmado"),
       a4: ag("c4", S(3), dia(0), "17:30", "agendado"),
       a5: ag("c5", S(2), dia(1), "08:00", "confirmado"),
