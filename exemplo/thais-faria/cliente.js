@@ -1,0 +1,1 @@
+window.CLIENTE = {"nome": "Thais Faria", "sigla": "TF", "cidade": "Santo Antônio do Monte", "titulo": "Thais Faria · Agenda", "site": "", "firebase": {}, "anamnese": "brow", "tema": {"accent": "#A4566B", "accentSoft": "#F8E8EB", "gold": "linear-gradient(135deg,#E3B3BE 0%,#C27F90 50%,#A4566B 100%)", "goldText": "linear-gradient(180deg,#D59AA8 0%,#B96F82 55%,#954A5E 100%)"}};
